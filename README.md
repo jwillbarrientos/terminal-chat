@@ -33,11 +33,6 @@ Chat por terminal en Java usando sockets TCP. Permite que varios dispositivos se
 - `Client`: abre un `Socket` contra `localhost:1500`, envía lo que se escriba por teclado y lanza un hilo para recibir.
 - `ClientReader`: imprime en pantalla los mensajes que llegan desde el servidor.
 
-## Requisitos
-
-- JDK 8 o superior
-- Maven 3.x
-
 ## Compilar
 
 ```bash
